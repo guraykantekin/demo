@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Yılmaz Koltuk Yıkama",
+  "uzun_ad": "Yılmaz Koltuk Yıkama Eskişehir",
+  "slogan": "Koltuğunuz, evinizde, ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0554 172 63 79",
+  "telefon_link": "+905541726379",
+  "whatsapp": "905541726379",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Eskişehir geneli — adresinize geliyoruz",
+  "harita_sorgu": "Yılmaz Koltuk Yıkama Eskişehir Eskişehir",
+  "ilce": "Eskişehir geneli",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 5.0,
+  "google_yorum_sayisi": 1,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1lmaz%20Koltuk%20Y%C4%B1kama%20Eskisehir&query_place_id=ChIJy-aO-bJlTooRt4OkIPx0NHs",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde yıkama. Leke, koku ve toz akarına karşı derin temizlik.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Köşe & L Koltuk",
+      "aciklama": "Büyük takımlar ve köşe koltuklar yerinde, tek seferde.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yatak & Baza Yıkama",
+      "aciklama": "Ter, leke ve alerjenlere karşı hijyenik temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Sandalye & Puf",
+      "aciklama": "Kumaş sandalye, puf ve berjerlerde yerinde yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Araç Koltuğu",
+      "aciklama": "Kumaş araç koltuklarında derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan fotoğraf gönderin",
+    "Fiyatı hemen öğrenin, günü birlikte seçelim",
+    "Ekibimiz adresinize gelsin, yerinde yıkasın",
+    "Temiz, kokusuz, kullanıma hazır koltuk"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Yerinde yıkama — koltuğunuz evden çıkmaz",
+    "Fotoğrafla hızlı fiyat",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Yılmaz Koltuk Yıkama | Eskişehir Koltuk Yıkama ve Köşe & L Koltuk",
+    "aciklama": "Eskişehir bölgesinde koltuk yıkama, köşe & l koltuk ve yatak & baza yıkama. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: lacivert",
+    "ana": "#1D4E89",
+    "koyu": "#0D1B2E",
+    "vurgu": "#F28C28",
+    "kirmizi": "#C2401B",
+    "zemin": "#F4F6FA"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Yılmaz Koltuk Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/yilmaz-koltuk/"
+}

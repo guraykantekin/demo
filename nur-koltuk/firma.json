@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Nur Koltuk ve Yatak Yıkama",
+  "uzun_ad": "Nur Koltuk ve Yatak Yıkama",
+  "slogan": "Koltuğunuz, evinizde, ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0535 329 93 18",
+  "telefon_link": "+905353299318",
+  "whatsapp": "905353299318",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Çamlıca Mah., Şanlı Efe Sk. No:9, Tepebaşı / Eskişehir",
+  "harita_sorgu": "Çamlıca Mah., Şanlı Efe Sk. No:9, Tepebaşı / Eskişehir",
+  "ilce": "Tepebaşı",
+  "hizmet_bolgesi": [
+    "Tepebaşı",
+    "Odunpazarı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 0,
+  "google_yorum_sayisi": 0,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Nur%20Koltuk%20ve%20Yatak%20Y%C4%B1kama&query_place_id=ChIJ82nwAqAXzBQRUamURsSxct0",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde yıkama. Leke, koku ve toz akarına karşı derin temizlik.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Köşe & L Koltuk",
+      "aciklama": "Büyük takımlar ve köşe koltuklar yerinde, tek seferde.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yatak & Baza Yıkama",
+      "aciklama": "Ter, leke ve alerjenlere karşı hijyenik temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Sandalye & Puf",
+      "aciklama": "Kumaş sandalye, puf ve berjerlerde yerinde yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Araç Koltuğu",
+      "aciklama": "Kumaş araç koltuklarında derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan fotoğraf gönderin",
+    "Fiyatı hemen öğrenin, günü birlikte seçelim",
+    "Ekibimiz adresinize gelsin, yerinde yıkasın",
+    "Temiz, kokusuz, kullanıma hazır koltuk"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Yerinde yıkama — koltuğunuz evden çıkmaz",
+    "Fotoğrafla hızlı fiyat",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Nur Koltuk ve Yatak Yıkama | Eskişehir Koltuk Yıkama ve Köşe & L Koltuk",
+    "aciklama": "Eskişehir Tepebaşı bölgesinde koltuk yıkama, köşe & l koltuk ve yatak & baza yıkama. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: bordo",
+    "ana": "#8E2A3B",
+    "koyu": "#2A1018",
+    "vurgu": "#E8A33D",
+    "kirmizi": "#5E8C6A",
+    "zemin": "#FAF6F4"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Nur Koltuk ve Yatak Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/nur-koltuk/"
+}

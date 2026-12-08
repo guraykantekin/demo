@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Eskişehir Temizlik Şirketleri",
+  "uzun_ad": "Eskişehir Temizlik Şirketleri",
+  "slogan": "Eviniz tertemiz, siz dinlenin.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0553 500 18 30",
+  "telefon_link": "+905535001830",
+  "whatsapp": "905535001830",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "İstiklal Mah., Yeşiltepe Sk. No:31, Odunpazarı / Eskişehir",
+  "harita_sorgu": "İstiklal Mah., Yeşiltepe Sk. No:31, Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 0,
+  "google_yorum_sayisi": 0,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Eskisehir%20Temizlik%20Sirketleri&query_place_id=ChIJ92SgzggWzBQRs0fOIUSMVWU",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Ev Temizliği",
+      "aciklama": "Düzenli ya da tek seferlik, baştan sona ev temizliği.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Ofis Temizliği",
+      "aciklama": "İş yerleri için düzenli ve titiz temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Taşınma Öncesi / Sonrası",
+      "aciklama": "Yeni evinize tertemiz girin, eskisini tertemiz teslim edin.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Evi ve ihtiyacınızı anlatın, fiyatı öğrenin",
+    "Ekibimiz belirlenen gün gelsin",
+    "Tertemiz bir eve dönün"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Ev, ofis ve taşınma temizliği",
+    "Koltuk ve halı yıkama da yapıyoruz",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Eskişehir Temizlik Şirketleri | Eskişehir Ev Temizliği ve Ofis Temizliği",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde ev temizliği, ofis temizliği ve taşınma öncesi / sonrası. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: mor",
+    "ana": "#5B3F8C",
+    "koyu": "#1E1433",
+    "vurgu": "#F0B429",
+    "kirmizi": "#B8325A",
+    "zemin": "#F7F5FA"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Eskişehir Temizlik Şirketleri için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/eskisehir-temizlik-sirketleri/"
+}

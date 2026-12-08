@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Meşelik Halı ve Koltuk Yıkama",
+  "uzun_ad": "Meşelik Halı ve Koltuk Yıkama",
+  "slogan": "Halınız, koltuğunuz ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0543 778 72 41",
+  "telefon_link": "+905437787241",
+  "whatsapp": "905437787241",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Büyükdere Mah., Şenollar Sk. No:21 D:2, Odunpazarı / Eskişehir",
+  "harita_sorgu": "Büyükdere Mah., Şenollar Sk. No:21 D:2, Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 4.1,
+  "google_yorum_sayisi": 72,
+  "puan_goster": true,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Meselik%20Hal%C4%B1%20ve%20Koltuk%20Y%C4%B1kama&query_place_id=ChIJ8zTyvrwXzBQRsAxlCDhGYwU",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Adresten alım, yıkama, kurutma ve teslim.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde yıkama. Leke, koku ve toz akarına karşı derin temizlik.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Yatak & Baza Yıkama",
+      "aciklama": "Ter, leke ve alerjenlere karşı hijyenik temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Sandalye & Araç Koltuğu",
+      "aciklama": "Kumaş sandalye ve araç koltuklarında yerinde yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yorgan & Battaniye",
+      "aciklama": "Büyük ev tekstili için hijyenik yıkama.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan fotoğraf gönderin",
+    "Fiyatı hemen öğrenin, günü birlikte seçelim",
+    "Halıyı alalım, koltuğu yerinde yıkayalım",
+    "Temiz, kokusuz, kullanıma hazır teslim"
+  ],
+  "neden_biz": [
+    "Google'da 4,1 puan · 72 değerlendirme",
+    "Halıda adresten alım ve teslim",
+    "Koltukta yerinde yıkama",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Meşelik Halı ve Koltuk Yıkama | Eskişehir Halı Yıkama ve Koltuk Yıkama",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde halı yıkama, koltuk yıkama ve yatak & baza yıkama. Google'da 4,1 puan, 72 değerlendirme. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: zumrut",
+    "ana": "#1F7A4D",
+    "koyu": "#10261C",
+    "vurgu": "#E9B949",
+    "kirmizi": "#A63A2B",
+    "zemin": "#F5F8F4"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Meşelik Halı ve Koltuk Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/meselik-hali-koltuk/"
+}

@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Avrupa Halı Yıkama",
+  "uzun_ad": "Avrupa Halı Yıkama Eskişehir",
+  "slogan": "Halınız tertemiz, ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0222 340 44 88",
+  "telefon_link": "+902223404488",
+  "whatsapp": null,
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Uluönder Mah., No:110 D:1, Tepebaşı / Eskişehir",
+  "harita_sorgu": "Uluönder Mah., No:110 D:1, Tepebaşı / Eskişehir",
+  "ilce": "Tepebaşı",
+  "hizmet_bolgesi": [
+    "Tepebaşı",
+    "Odunpazarı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 2.6,
+  "google_yorum_sayisi": 5,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Avrupa%20Hal%C4%B1%20Y%C4%B1kama%20Eskisehir&query_place_id=ChIJL4d3xIQWzBQRkcAiKe7-hYM",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Adresten alım, yıkama, kurutma ve teslim.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Yün & El Dokuma Halı",
+      "aciklama": "Değerli halılarınız için hassas, renk koruyan yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Stor Perde Yıkama",
+      "aciklama": "Stor ve tül perdeler için özenli yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yorgan & Battaniye",
+      "aciklama": "Büyük ev tekstili için hijyenik yıkama ve kurutma.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "Bizi arayın, halılarınızı söyleyin",
+    "Halınızı adresinizden alalım",
+    "Derin yıkama, durulama ve kurutma",
+    "Kokusuz, paketli teslim"
+  ],
+  "neden_biz": [
+    "Fiyat için tek telefon yeter",
+    "Derin yıkama ve kurutma",
+    "Adresten alım ve teslim",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Avrupa Halı Yıkama | Eskişehir Halı Yıkama ve Yün & El Dokuma Halı",
+    "aciklama": "Eskişehir Tepebaşı bölgesinde halı yıkama, yün & el dokuma halı ve stor perde yıkama. Fiyat için hemen arayın."
+  },
+  "renkler": {
+    "not": "Palet: bordo",
+    "ana": "#8E2A3B",
+    "koyu": "#2A1018",
+    "vurgu": "#E8A33D",
+    "kirmizi": "#5E8C6A",
+    "zemin": "#FAF6F4"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Avrupa Halı Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/avrupa-hali/"
+}

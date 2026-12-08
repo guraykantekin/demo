@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Pars Koltuk Yıkama",
+  "uzun_ad": "Pars Koltuk Yıkama 26",
+  "slogan": "Koltuğunuz, evinizde, ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0532 345 84 82",
+  "telefon_link": "+905323458482",
+  "whatsapp": "905323458482",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Eskişehir geneli — adresinize geliyoruz",
+  "harita_sorgu": "Pars Koltuk Yıkama 26 Eskişehir",
+  "ilce": "Eskişehir geneli",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 4.8,
+  "google_yorum_sayisi": 58,
+  "puan_goster": true,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Pars%20Koltuk%20Y%C4%B1kama%2026&query_place_id=ChIJo1I4TMU9zBQRe8vykvInKEU",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde yıkama. Leke, koku ve toz akarına karşı derin temizlik.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Köşe & L Koltuk",
+      "aciklama": "Büyük takımlar ve köşe koltuklar yerinde, tek seferde.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yatak & Baza Yıkama",
+      "aciklama": "Ter, leke ve alerjenlere karşı hijyenik temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Sandalye & Puf",
+      "aciklama": "Kumaş sandalye, puf ve berjerlerde yerinde yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Araç Koltuğu",
+      "aciklama": "Kumaş araç koltuklarında derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan fotoğraf gönderin",
+    "Fiyatı hemen öğrenin, günü birlikte seçelim",
+    "Ekibimiz adresinize gelsin, yerinde yıkasın",
+    "Temiz, kokusuz, kullanıma hazır koltuk"
+  ],
+  "neden_biz": [
+    "Google'da 4,8 puan · 58 değerlendirme",
+    "Yerinde yıkama — koltuğunuz evden çıkmaz",
+    "Fotoğrafla hızlı fiyat",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Pars Koltuk Yıkama | Eskişehir Koltuk Yıkama ve Köşe & L Koltuk",
+    "aciklama": "Eskişehir bölgesinde koltuk yıkama, köşe & l koltuk ve yatak & baza yıkama. Google'da 4,8 puan, 58 değerlendirme. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: kahve",
+    "ana": "#8A5A2B",
+    "koyu": "#2B1A0E",
+    "vurgu": "#E9B949",
+    "kirmizi": "#A63A2B",
+    "zemin": "#FAF6F1"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Pars Koltuk Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/pars-koltuk/"
+}

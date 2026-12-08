@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Safir Halı Yıkama",
+  "uzun_ad": "Safir Halı Yıkama Fabrikası",
+  "slogan": "Halınız fabrikamızda, ilk günkü gibi.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0222 227 15 17",
+  "telefon_link": "+902222271517",
+  "whatsapp": null,
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Yenidoğan Mah., Cumhuriyet Blv. No:168, Odunpazarı / Eskişehir",
+  "harita_sorgu": "Yenidoğan Mah., Cumhuriyet Blv. No:168, Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 4.2,
+  "google_yorum_sayisi": 101,
+  "puan_goster": true,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Safir%20Hal%C4%B1%20Y%C4%B1kama%20Fabrikas%C4%B1&query_place_id=ChIJD6_h1N89zBQRIddCqRkQt5w",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Adresten alım, fabrikada yıkama, kurutma ve teslim.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Yün & El Dokuma Halı",
+      "aciklama": "Değerli halılarınız için hassas, renk koruyan yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Stor Perde Yıkama",
+      "aciklama": "Stor ve tül perdeler için özenli yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Yorgan & Battaniye",
+      "aciklama": "Büyük ev tekstili için hijyenik yıkama ve kurutma.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "Bizi arayın, halılarınızı söyleyin",
+    "Halınızı adresinizden alalım",
+    "Fabrikada yıkama, durulama ve kurutma",
+    "Kokusuz, paketli teslim"
+  ],
+  "neden_biz": [
+    "Google'da 4,2 puan · 101 değerlendirme",
+    "Fabrika tipi yıkama ve kurutma",
+    "Adresten alım ve teslim",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Safir Halı Yıkama | Eskişehir Halı Yıkama ve Yün & El Dokuma Halı",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde halı yıkama, yün & el dokuma halı ve stor perde yıkama. Google'da 4,2 puan, 101 değerlendirme. Fiyat için hemen arayın."
+  },
+  "renkler": {
+    "not": "Palet: safir",
+    "ana": "#1F5FA8",
+    "koyu": "#0C1A33",
+    "vurgu": "#E9C46A",
+    "kirmizi": "#9B2335",
+    "zemin": "#F3F6FB"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Safir Halı Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/safir-hali/"
+}

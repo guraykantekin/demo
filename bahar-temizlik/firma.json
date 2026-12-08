@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Bahar Temizlik",
+  "uzun_ad": "Eskişehir Bahar Temizlik",
+  "slogan": "Eviniz tertemiz, siz dinlenin.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0538 330 60 26",
+  "telefon_link": "+905383306026",
+  "whatsapp": "905383306026",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Kurtuluş Mah., Odunpazarı / Eskişehir",
+  "harita_sorgu": "Kurtuluş Mah., Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 5.0,
+  "google_yorum_sayisi": 2,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Eskisehir%20Bahar%20Temizlik&query_place_id=ChIJjTb1yLs9zBQRmL-EKDeSAj0",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Ev Temizliği",
+      "aciklama": "Düzenli ya da tek seferlik, baştan sona ev temizliği.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Ofis Temizliği",
+      "aciklama": "İş yerleri için düzenli ve titiz temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Taşınma Öncesi / Sonrası",
+      "aciklama": "Yeni evinize tertemiz girin, eskisini tertemiz teslim edin.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Evi ve ihtiyacınızı anlatın, fiyatı öğrenin",
+    "Ekibimiz belirlenen gün gelsin",
+    "Tertemiz bir eve dönün"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Ev, ofis ve taşınma temizliği",
+    "Koltuk ve halı yıkama da yapıyoruz",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Bahar Temizlik | Eskişehir Ev Temizliği ve Ofis Temizliği",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde ev temizliği, ofis temizliği ve taşınma öncesi / sonrası. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: kahve",
+    "ana": "#8A5A2B",
+    "koyu": "#2B1A0E",
+    "vurgu": "#E9B949",
+    "kirmizi": "#A63A2B",
+    "zemin": "#FAF6F1"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Bahar Temizlik için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/bahar-temizlik/"
+}

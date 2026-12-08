@@ -1,0 +1,81 @@
+{
+  "firma_adi": "İclal Temizlik",
+  "uzun_ad": "İclal Temizlik Eskişehir",
+  "slogan": "Eviniz tertemiz, siz dinlenin.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0545 308 65 65",
+  "telefon_link": "+905453086565",
+  "whatsapp": "905453086565",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Hoşnudiye Mah., İsmet İnönü-1 Blv. No:20, Tepebaşı / Eskişehir",
+  "harita_sorgu": "Hoşnudiye Mah., İsmet İnönü-1 Blv. No:20, Tepebaşı / Eskişehir",
+  "ilce": "Tepebaşı",
+  "hizmet_bolgesi": [
+    "Tepebaşı",
+    "Odunpazarı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 2.7,
+  "google_yorum_sayisi": 13,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=%C4%B0clal%20Temizlik%20Eskisehir&query_place_id=ChIJOVH-2MwVzBQRBF4FKLWkNxY",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Ev Temizliği",
+      "aciklama": "Düzenli ya da tek seferlik, baştan sona ev temizliği.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Ofis Temizliği",
+      "aciklama": "İş yerleri için düzenli ve titiz temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Taşınma Öncesi / Sonrası",
+      "aciklama": "Yeni evinize tertemiz girin, eskisini tertemiz teslim edin.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Evi ve ihtiyacınızı anlatın, fiyatı öğrenin",
+    "Ekibimiz belirlenen gün gelsin",
+    "Tertemiz bir eve dönün"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Ev, ofis ve taşınma temizliği",
+    "Koltuk ve halı yıkama da yapıyoruz",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "İclal Temizlik | Eskişehir Ev Temizliği ve Ofis Temizliği",
+    "aciklama": "Eskişehir Tepebaşı bölgesinde ev temizliği, ofis temizliği ve taşınma öncesi / sonrası. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: safir",
+    "ana": "#1F5FA8",
+    "koyu": "#0C1A33",
+    "vurgu": "#E9C46A",
+    "kirmizi": "#9B2335",
+    "zemin": "#F3F6FB"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa İclal Temizlik için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/iclal-temizlik/"
+}

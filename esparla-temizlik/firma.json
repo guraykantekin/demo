@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Esparla Temizlik",
+  "uzun_ad": "Esparla Temizlik Eskişehir",
+  "slogan": "Eviniz tertemiz, siz dinlenin.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0501 941 26 15",
+  "telefon_link": "+905019412615",
+  "whatsapp": "905019412615",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Arifiye Mah., Kıbrıs Şehitleri Cd. No:12, Odunpazarı / Eskişehir",
+  "harita_sorgu": "Arifiye Mah., Kıbrıs Şehitleri Cd. No:12, Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 0,
+  "google_yorum_sayisi": 0,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Esparla%20Temizlik%20Eskisehir&query_place_id=ChIJ15ZV4klKLSIRQnC1Ay53XlA",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Ev Temizliği",
+      "aciklama": "Düzenli ya da tek seferlik, baştan sona ev temizliği.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Ofis Temizliği",
+      "aciklama": "İş yerleri için düzenli ve titiz temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Taşınma Öncesi / Sonrası",
+      "aciklama": "Yeni evinize tertemiz girin, eskisini tertemiz teslim edin.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Evi ve ihtiyacınızı anlatın, fiyatı öğrenin",
+    "Ekibimiz belirlenen gün gelsin",
+    "Tertemiz bir eve dönün"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Ev, ofis ve taşınma temizliği",
+    "Koltuk ve halı yıkama da yapıyoruz",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Esparla Temizlik | Eskişehir Ev Temizliği ve Ofis Temizliği",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde ev temizliği, ofis temizliği ve taşınma öncesi / sonrası. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: lacivert",
+    "ana": "#1D4E89",
+    "koyu": "#0D1B2E",
+    "vurgu": "#F28C28",
+    "kirmizi": "#C2401B",
+    "zemin": "#F4F6FA"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Esparla Temizlik için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/esparla-temizlik/"
+}

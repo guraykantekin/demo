@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Balcıoğlum Stor Perde Yıkama",
+  "uzun_ad": "Balcıoğlum Stor Perde Yıkama",
+  "slogan": "Perdeniz, halınız tertemiz.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0551 995 10 06",
+  "telefon_link": "+905519951006",
+  "whatsapp": "905519951006",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Tunalı Mah., Turgut Reis Cd. No:85/A, Tepebaşı / Eskişehir",
+  "harita_sorgu": "Tunalı Mah., Turgut Reis Cd. No:85/A, Tepebaşı / Eskişehir",
+  "ilce": "Tepebaşı",
+  "hizmet_bolgesi": [
+    "Tepebaşı",
+    "Odunpazarı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 0,
+  "google_yorum_sayisi": 0,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Balc%C4%B1o%C4%9Flum%20Stor%20Perde%20Y%C4%B1kama&query_place_id=ChIJe0KOJ0YVzBQRyP7zm8NIGRs",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Stor Perde Yıkama",
+      "aciklama": "Stor perdeleriniz için özenli yıkama.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Tül & Fon Perde",
+      "aciklama": "Tül ve fon perdeler için hassas yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin yıkama ve kurutma.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Yorgan & Battaniye",
+      "aciklama": "Büyük ev tekstili için hijyenik yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Kumaş koltuklarda derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Fiyatı ve alım gününü öğrenin",
+    "Perde ve halılarınızı özenle yıkayalım",
+    "Temiz, kokusuz teslim"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Stor perde ve halı tek adreste",
+    "Fotoğrafla hızlı fiyat",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Balcıoğlum Stor Perde Yıkama | Eskişehir Stor Perde Yıkama ve Tül & Fon Perde",
+    "aciklama": "Eskişehir Tepebaşı bölgesinde stor perde yıkama, tül & fon perde ve halı yıkama. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: gok",
+    "ana": "#176A9C",
+    "koyu": "#0B2236",
+    "vurgu": "#FFC145",
+    "kirmizi": "#D1495B",
+    "zemin": "#F3F8FB"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Balcıoğlum Stor Perde Yıkama için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/balcioglum-perde/"
+}

@@ -1,0 +1,81 @@
+{
+  "firma_adi": "Nursen Temizlik",
+  "uzun_ad": "Nursen Temizlik Eskişehir",
+  "slogan": "Eviniz tertemiz, siz dinlenin.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0551 033 96 53",
+  "telefon_link": "+905510339653",
+  "whatsapp": "905510339653",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Fevziçakmak Mah., Balıcı Sk. No:16, Tepebaşı / Eskişehir",
+  "harita_sorgu": "Fevziçakmak Mah., Balıcı Sk. No:16, Tepebaşı / Eskişehir",
+  "ilce": "Tepebaşı",
+  "hizmet_bolgesi": [
+    "Tepebaşı",
+    "Odunpazarı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 4.0,
+  "google_yorum_sayisi": 63,
+  "puan_goster": true,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=Nursen%20Temizlik%20Eskisehir&query_place_id=ChIJ0_jqenw_zBQR9QoKA4EAvJM",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Ev Temizliği",
+      "aciklama": "Düzenli ya da tek seferlik, baştan sona ev temizliği.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Ofis Temizliği",
+      "aciklama": "İş yerleri için düzenli ve titiz temizlik.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Taşınma Öncesi / Sonrası",
+      "aciklama": "Yeni evinize tertemiz girin, eskisini tertemiz teslim edin.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Evinizde, yerinde koltuk yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da arayın",
+    "Evi ve ihtiyacınızı anlatın, fiyatı öğrenin",
+    "Ekibimiz belirlenen gün gelsin",
+    "Tertemiz bir eve dönün"
+  ],
+  "neden_biz": [
+    "Google'da 4,0 puan · 63 değerlendirme",
+    "Ev, ofis ve taşınma temizliği",
+    "Koltuk ve halı yıkama da yapıyoruz",
+    "Eskişehir'in her mahallesine servis"
+  ],
+  "seo": {
+    "baslik": "Nursen Temizlik | Eskişehir Ev Temizliği ve Ofis Temizliği",
+    "aciklama": "Eskişehir Tepebaşı bölgesinde ev temizliği, ofis temizliği ve taşınma öncesi / sonrası. Google'da 4,0 puan, 63 değerlendirme. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: gok",
+    "ana": "#176A9C",
+    "koyu": "#0B2236",
+    "vurgu": "#FFC145",
+    "kirmizi": "#D1495B",
+    "zemin": "#F3F8FB"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa Nursen Temizlik için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/nursen-temizlik/"
+}

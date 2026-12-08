@@ -1,0 +1,81 @@
+{
+  "firma_adi": "İdeal Kuru Temizleme",
+  "uzun_ad": "İdeal Kuru Temizleme ve Halı Yıkama",
+  "slogan": "Kıyafetiniz, halınız, perdeniz tertemiz.",
+  "sehir": "Eskişehir",
+  "telefon_gorunen": "0552 646 21 26",
+  "telefon_link": "+905526462126",
+  "whatsapp": "905526462126",
+  "whatsapp_mesaj": "Merhaba, web sitenizden ulaşıyorum. Fiyat almak istiyorum.",
+  "adres": "Kırmızıtoprak Mah., Odunpazarı / Eskişehir",
+  "harita_sorgu": "Kırmızıtoprak Mah., Odunpazarı / Eskişehir",
+  "ilce": "Odunpazarı",
+  "hizmet_bolgesi": [
+    "Odunpazarı",
+    "Tepebaşı",
+    "Eskişehir merkez"
+  ],
+  "google_puan": 3.2,
+  "google_yorum_sayisi": 9,
+  "puan_goster": false,
+  "google_harita_linki": "https://www.google.com/maps/search/?api=1&query=%C4%B0deal%20Kuru%20Temizleme%20ve%20Hal%C4%B1%20Y%C4%B1kama&query_place_id=ChIJR7DnXAkWzBQRTA-ZS3M3spc",
+  "calisma_saatleri": "Firma ile teyit edilecek (yer tutucu: Pzt–Cmt 08:00–20:00)",
+  "hizmetler": [
+    {
+      "ad": "Kuru Temizleme",
+      "aciklama": "Takım elbise, mont, kaban ve özel kıyafetler için özenli temizlik.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Halı Yıkama",
+      "aciklama": "Halılarınız için derin yıkama ve kurutma.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Stor Perde Yıkama",
+      "aciklama": "Stor ve tül perdeler için özenli yıkama.",
+      "teyit_edilecek": false
+    },
+    {
+      "ad": "Yorgan & Battaniye",
+      "aciklama": "Büyük ev tekstili için hijyenik yıkama.",
+      "teyit_edilecek": true
+    },
+    {
+      "ad": "Koltuk Yıkama",
+      "aciklama": "Kumaş koltuklarda derin temizlik.",
+      "teyit_edilecek": true
+    }
+  ],
+  "nasil_calisir": [
+    "WhatsApp’tan yazın ya da dükkânımıza uğrayın",
+    "Fiyatı ve teslim gününü öğrenin",
+    "Özenle temizleyelim",
+    "Temiz, kokusuz, paketli teslim"
+  ],
+  "neden_biz": [
+    "Fotoğrafla hızlı fiyat",
+    "Kuru temizleme, halı ve perde tek adreste",
+    "Fotoğrafla hızlı fiyat",
+    "Kırmızıtoprak'ta, merkeze yakın"
+  ],
+  "seo": {
+    "baslik": "İdeal Kuru Temizleme | Eskişehir Kuru Temizleme ve Halı Yıkama",
+    "aciklama": "Eskişehir Odunpazarı bölgesinde kuru temizleme, halı yıkama ve stor perde yıkama. Fiyat için WhatsApp'tan yazın."
+  },
+  "renkler": {
+    "not": "Palet: gece",
+    "ana": "#0F7B6C",
+    "koyu": "#111827",
+    "vurgu": "#F59E0B",
+    "kirmizi": "#DC2626",
+    "zemin": "#F5F7F8"
+  },
+  "demo": {
+    "aktif": true,
+    "serit_metni": "Bu sayfa İdeal Kuru Temizleme için hazırlanmış örnek bir tasarımdır.",
+    "tasarimci": "Güray Kantekin",
+    "tasarimci_whatsapp": "905019124066"
+  },
+  "site_adresi": "https://guraykantekin.github.io/demo/ideal-kuru-temizleme/"
+}
