@@ -106,10 +106,14 @@ nav.ana .btn{padding:11px 22px;margin-left:10px;color:var(--gece)}
 .hero-belge{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .hb{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px 16px 8px 8px;backdrop-filter:blur(4px)}
 .hb small{font-size:13px;line-height:1.3;color:#e8e6e2;font-weight:600}
-.logo-yer{display:grid;place-items:center;width:58px;height:42px;background:#fff;border-radius:8px;font-family:"Barlow Condensed";font-weight:800;font-size:17px;color:var(--gece);flex:0 0 auto;overflow:hidden}
-.logo-yer img{max-width:90%;max-height:85%;object-fit:contain}
-.logo-yer.kucuk{float:right;width:52px;height:38px;border:1px solid #eee;font-size:15px;position:relative;z-index:1}
+.logo-yer{display:grid;place-items:center;width:52px;height:52px;padding:3px;background:#fff;border-radius:8px;font-family:"Barlow Condensed";font-weight:800;font-size:17px;color:var(--gece);flex:0 0 auto;overflow:hidden}
+.logo-yer img{max-width:100%;max-height:100%;object-fit:contain}
+.logo-yer.genis-logo{width:96px;padding:6px 8px}
+.f-logolar{display:flex;gap:10px;margin-top:18px}
+.f-logolar .logo-yer{height:56px;width:56px}.f-logolar .logo-yer.genis-logo{width:110px}
+.logo-yer.kucuk{margin-bottom:12px;width:50px;height:50px;border:1px solid #eee;font-size:15px;position:relative;z-index:1}
 .belge.genis{grid-column:1/-1}
+.logo-yer.kucuk.genis-logo{width:84px;height:40px}
 .park-kutu span em{display:block;font-style:normal;font-size:13px;color:var(--sari);margin-top:2px}
 
 /* KURUMSAL */
@@ -418,8 +422,8 @@ footer .marka b{color:#fff}
       <a href="#tesisler" class="btn btn-cizgi">Tesislerimizi Keşfedin</a>
     </div>
     <div class="hero-belge">
-      <div class="hb"><span class="logo-yer" data-logo="thbb">THBB</span><small>Türkiye Hazır Beton<br>Birliği Üyesi</small></div>
-      <div class="hb"><span class="logo-yer" data-logo="kgs">KGS</span><small>KGS Uygunluk<br>Belgeli Üretim</small></div>
+      <div class="hb"><span class="logo-yer" data-logo="thbb"><img src="img/thbb-logo.png" alt="Türkiye Hazır Beton Birliği logosu"></span><small>Türkiye Hazır Beton<br>Birliği Üyesi</small></div>
+      <div class="hb"><span class="logo-yer genis-logo" data-logo="kgs"><img src="img/kgs-logo.png" alt="KGS logosu"></span><small>KGS Uygunluk<br>Belgeli Üretim</small></div>
     </div>
   </div>
   <div class="hero-serit">
@@ -592,11 +596,11 @@ footer .marka b{color:#fff}
         <h2 class="baslik">Her mikser <em>test edilmiş</em> güvence taşır</h2>
         <p class="giris">Üretimimiz TS EN 206 ve TS 13515 standartlarına göre kurulmuş Fabrika Üretim Kontrol sistemiyle yürütülür. Girdi malzemeden nihai ürüne kadar her aşama kalite planlarıyla izlenir ve kayıt altına alınır.</p>
         <div class="belgeler">
-          <div class="belge"><span class="logo-yer kucuk" data-logo="kgs">KGS</span><b>KGS Uygunluk Belgesi</b><span>Hazır betonda Kalite Güvence Sistemi</span></div>
+          <div class="belge"><span class="logo-yer kucuk genis-logo" data-logo="kgs"><img src="img/kgs-logo.png" alt="KGS logosu"></span><b>KGS Uygunluk Belgesi</b><span>Hazır betonda Kalite Güvence Sistemi</span></div>
           <div class="belge"><b>G Uygunluk Belgesi</b><span>Yapı malzemesi ulusal uygunluk</span></div>
           <div class="belge"><b>ISO 9001:2015</b><span>Kalite Yönetim Sistemi Sertifikası</span></div>
           <div class="belge"><b>TS EN 206 · TS 13515</b><span>Fabrika üretim kontrolü ve beton standardı</span></div>
-          <div class="belge genis"><span class="logo-yer kucuk" data-logo="thbb">THBB</span><b>Türkiye Hazır Beton Birliği Üyesi</b><span>Sektörün kalite ve etik ilkelerine bağlı üretim</span></div>
+          <div class="belge genis"><span class="logo-yer kucuk" data-logo="thbb"><img src="img/thbb-logo.png" alt="Türkiye Hazır Beton Birliği logosu"></span><b>Türkiye Hazır Beton Birliği Üyesi</b><span>Sektörün kalite ve etik ilkelerine bağlı üretim</span></div>
         </div>
       </div>
       <div class="lab gorun gecik1">
@@ -746,6 +750,7 @@ footer .marka b{color:#fff}
       <div>
         <a href="#" class="marka"><img src="img/logo.svg" alt="" width="50" height="50"><div><b>ARI GROUP</b><small>Beton · Agrega · Nakliye</small></div></a>
         <p class="f-unvan">Arı Hafriyat Nakliyat İnşaat Malzemeleri Sanayi ve Ticaret Limited Şirketi<br>ARI GROUP, Türk Patent tescilli markamızdır (2014).</p>
+        <div class="f-logolar"><span class="logo-yer" data-logo="thbb"><img src="img/thbb-logo.png" alt="Türkiye Hazır Beton Birliği üyesi"></span><span class="logo-yer genis-logo" data-logo="kgs"><img src="img/kgs-logo.png" alt="KGS Uygunluk Belgesi"></span></div>
       </div>
       <div><h5>Kurumsal</h5><ul><li><a href="#kurumsal">Hakkımızda</a></li><li><a href="#kalite">Kalite Politikası</a></li><li><a href="#referanslar">Referanslar</a></li><li><a href="#galeri">Galeri</a></li></ul></div>
       <div><h5>Faaliyetler</h5><ul><li><a href="#faaliyetler">Hazır Beton</a></li><li><a href="#faaliyetler">Agrega</a></li><li><a href="#faaliyetler">Mikronize Öğütme</a></li><li><a href="#faaliyetler">Nakliye & Hafriyat</a></li></ul></div>
