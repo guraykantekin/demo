@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arı Group | Hazır Beton, Agrega ve Nakliye · Bozüyük / Bilecik</title>
-<meta name="description" content="1968'den bu yana Bozüyük'te: hazır beton, kırma taş agrega, mikronize öğütme ve nakliye. KGS ve ISO 9001:2015 belgeli üretim, 3 laboratuvar, 14 transmikser.">
+<meta name="description" content="1968'den bu yana Bozüyük'te: hazır beton, kırma taş agrega, mikronize öğütme ve nakliye. Türkiye Hazır Beton Birliği üyesi, KGS ve ISO 9001:2015 belgeli üretim.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1c1f2a">
 <meta property="og:type" content="website">
@@ -97,11 +97,20 @@ nav.ana .btn{padding:11px 22px;margin-left:10px;color:var(--gece)}
 .hero .butonlar{display:flex;gap:14px;flex-wrap:wrap}
 .hero-petek{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(520px,45vw);opacity:.12;z-index:1}
 .hero-serit{position:absolute;left:0;right:0;bottom:0;z-index:3}
-.hero-serit .kap{display:grid;grid-template-columns:repeat(4,1fr);background:var(--sari);border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.hero-serit .kap{display:grid;grid-template-columns:1.05fr 1.15fr 1.1fr 1.25fr;background:var(--sari);border-radius:var(--r) var(--r) 0 0;overflow:hidden}
 .hero-serit div.k{padding:22px 26px;color:var(--gece);border-right:1px solid rgba(28,31,42,.15)}
 .hero-serit div.k:last-child{border:0}
-.hero-serit b{font-family:"Barlow Condensed";font-size:clamp(28px,3vw,40px);font-weight:800;display:block;line-height:1}
-.hero-serit span{font-size:14px;font-weight:600;opacity:.85}
+.hero-serit b{font-family:"Barlow Condensed";font-size:clamp(26px,2.7vw,38px);font-weight:800;display:block;line-height:1}
+.hero-serit span{font-size:14px;font-weight:600;opacity:.9;display:block}
+.hero-serit span em{display:block;font-style:normal;font-weight:500;font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.35}
+.hero-belge{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hb{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px 16px 8px 8px;backdrop-filter:blur(4px)}
+.hb small{font-size:13px;line-height:1.3;color:#e8e6e2;font-weight:600}
+.logo-yer{display:grid;place-items:center;width:58px;height:42px;background:#fff;border-radius:8px;font-family:"Barlow Condensed";font-weight:800;font-size:17px;color:var(--gece);flex:0 0 auto;overflow:hidden}
+.logo-yer img{max-width:90%;max-height:85%;object-fit:contain}
+.logo-yer.kucuk{float:right;width:52px;height:38px;border:1px solid #eee;font-size:15px;position:relative;z-index:1}
+.belge.genis{grid-column:1/-1}
+.park-kutu span em{display:block;font-style:normal;font-size:13px;color:var(--sari);margin-top:2px}
 
 /* KURUMSAL */
 .kurumsal-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
@@ -136,8 +145,8 @@ nav.ana .btn{padding:11px 22px;margin-left:10px;color:var(--gece)}
 .kart .resim{aspect-ratio:4/3;overflow:hidden;position:relative}
 .kart .resim img{width:100%;height:100%;object-fit:cover;transition:.6s}
 .kart:hover .resim img{transform:scale(1.07)}
-.kart .no{position:absolute;left:16px;bottom:-22px;width:52px;height:52px;background:var(--sari);clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);display:grid;place-items:center;font-family:"Barlow Condensed";font-weight:800;font-size:20px;color:var(--gece)}
-.kart .ic{padding:34px 22px 26px}
+.kart .no{position:absolute;left:16px;top:16px;box-shadow:0 6px 14px rgba(0,0,0,.3);width:52px;height:52px;background:var(--sari);clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);display:grid;place-items:center;font-family:"Barlow Condensed";font-weight:800;font-size:20px;color:var(--gece)}
+.kart .ic{padding:24px 22px 26px}
 .kart h3{font-size:26px;margin-bottom:8px}
 .kart p{font-size:15.5px;color:var(--soluk)}
 .kart ul{list-style:none;margin-top:12px;font-size:14.5px}
@@ -179,7 +188,7 @@ nav.ana .btn{padding:11px 22px;margin-left:10px;color:var(--gece)}
 .park .kap{position:relative}
 .park h2{color:#fff}
 .park .giris{color:#b9b7b3}
-.park-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.park-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:50px}
 .park-kutu{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);border-radius:var(--r);padding:26px;backdrop-filter:blur(3px);transition:.3s}
 .park-kutu:hover{border-color:var(--sari);background:rgba(249,168,0,.08)}
 .park-kutu svg{width:38px;height:38px;stroke:var(--sari);fill:none;stroke-width:1.6;margin-bottom:16px}
@@ -214,7 +223,7 @@ nav.ana .btn{padding:11px 22px;margin-left:10px;color:var(--gece)}
 
 /* REFERANSLAR */
 .referans{background:var(--gri-acik)}
-.ref-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.ref-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .ref{background:#fff;border-radius:12px;padding:22px 20px;border-bottom:3px solid transparent;transition:.3s;display:flex;flex-direction:column;gap:8px}
 .ref:hover{border-color:var(--sari);transform:translateY(-4px);box-shadow:var(--golge)}
 .ref b{font-family:"Barlow Condensed";font-size:22px;line-height:1.1;color:var(--gece)}
@@ -309,7 +318,7 @@ footer .marka b{color:#fff}
 @media (max-width:1100px){
   .kartlar{grid-template-columns:repeat(2,1fr)}
   .ref-grid{grid-template-columns:repeat(3,1fr)}
-  .park-grid{grid-template-columns:repeat(2,1fr)}
+  .park-grid{grid-template-columns:repeat(3,1fr)}
   .f-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:960px){
@@ -338,7 +347,7 @@ footer .marka b{color:#fff}
   .hero-bg{background-image:url(img/santral.jpg);background-position:center 30%}
   .hero::after{background:linear-gradient(180deg,rgba(28,31,42,.55) 0%,rgba(28,31,42,.92) 65%)}
   .hero-serit{position:relative;margin-top:40px}
-  .hero-serit .kap{grid-template-columns:1fr 1fr;border-radius:var(--r);width:100%}
+  .hero-serit .kap{grid-template-columns:1fr;border-radius:var(--r);width:100%}
   .hero-serit div.k{padding:16px 18px;border-bottom:1px solid rgba(28,31,42,.15)}
   .hero .butonlar .btn{flex:1;justify-content:center}
   .foto-yigin{padding:0 20px 40px 0}
@@ -347,6 +356,7 @@ footer .marka b{color:#fff}
   .kartlar{grid-template-columns:1fr}
   .ref-grid{grid-template-columns:1fr 1fr}
   .park-grid{grid-template-columns:1fr 1fr}
+  .hero-belge{margin-top:26px}.hb{flex:1;min-width:150px}
   .park-kutu{padding:18px}.park-kutu b{font-size:40px}
   .t-foto{grid-template-columns:1fr;height:auto}
   .t-foto > img{aspect-ratio:4/3}
@@ -372,7 +382,7 @@ footer .marka b{color:#fff}
       <a href="tel:+902283148441">0 228 314 84 41</a>
       <a href="mailto:info@arigroup.gen.tr">info@arigroup.gen.tr</a>
     </div>
-    <div class="sag"><span class="rozet">ISO 9001:2015</span><span class="rozet">KGS · G Uygunluk</span></div>
+    <div class="sag"><span class="rozet">THBB Üyesi</span><span class="rozet">KGS Uygunluk Belgeli</span><span class="rozet">ISO 9001:2015</span></div>
   </div>
 </div>
 
@@ -402,18 +412,22 @@ footer .marka b{color:#fff}
   <div class="kap">
     <span class="etiket">1968'den bu yana · Bozüyük / Bilecik</span>
     <h1>Sağlam yapılar <span>sağlam temelden</span></h1>
-    <p>Kendi taş ocaklarımızdan çıkan agregayla, belgeli santrallerimizde ürettiğimiz hazır betonu kendi filomuzla şantiyenize ulaştırıyoruz.</p>
+    <p>Türkiye Hazır Beton Birliği üyesi olarak, KGS Uygunluk Belgesi ile TS EN 206 standardında hazır beton üretiyor; kendi ocaklarımızın agregasıyla, kendi filomuzla şantiyenize ulaştırıyoruz.</p>
     <div class="butonlar">
       <a href="#teklif" class="btn btn-sari">Beton Teklifi Alın <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a href="#tesisler" class="btn btn-cizgi">Tesislerimizi Keşfedin</a>
     </div>
+    <div class="hero-belge">
+      <div class="hb"><span class="logo-yer" data-logo="thbb">THBB</span><small>Türkiye Hazır Beton<br>Birliği Üyesi</small></div>
+      <div class="hb"><span class="logo-yer" data-logo="kgs">KGS</span><small>KGS Uygunluk<br>Belgeli Üretim</small></div>
+    </div>
   </div>
   <div class="hero-serit">
     <div class="kap">
-      <div class="k"><b data-say="1968">1968</b><span>Köklü aile firması</span></div>
-      <div class="k"><b>3</b><span>Üretim tesisi</span></div>
-      <div class="k"><b data-say="2400000" data-ayrac="1">2.400.000</b><span>Ton/yıl agrega kapasitesi</span></div>
-      <div class="k"><b data-say="14">14</b><span>Transmikser</span></div>
+      <div class="k"><b>1968'den beri</b><span>Köklü aile firması</span></div>
+      <div class="k"><b>5</b><span>Üretim tesisi<em>2 hazır beton santrali · 2 agrega ocağı ve konkasör · 1 mikronize öğütme</em></span></div>
+      <div class="k"><b data-say="4000000">4.000.000</b><span>Ton/yıl agrega satış kapasitesi<em>İki ocakta toplam</em></span></div>
+      <div class="k"><b data-say="32">32</b><span>Araç ve iş makinesi<em>14 transmikser · 3 beton pompası · 8 kırkayak · 2 tır çekici · 3 loder · 2 ekskavatör</em></span></div>
     </div>
   </div>
 </section>
@@ -444,7 +458,7 @@ footer .marka b{color:#fff}
       <div class="adim gorun gecik1"><div class="nokta"></div><b>1993</b><p>Nevi değişikliğiyle Arı Hafriyat Nakliyat İnş. Malz. San. ve Tic. Ltd. Şti. kuruldu.</p></div>
       <div class="adim gorun gecik2"><div class="nokta"></div><b>2014</b><p>Bozüyük hazır beton tesisi üretime başladı, ARI GROUP markası tescil edildi.</p></div>
       <div class="adim gorun gecik3"><div class="nokta"></div><b>2023</b><p>Şirket yapılanmasıyla tek ortak Vural Sipahioğlu yönetiminde yeni dönem.</p></div>
-      <div class="adim gorun gecik3"><div class="nokta"></div><b>2026</b><p>Söğüt Oluklu'da yeni hazır beton tesisinin kuruluş çalışmaları başladı.</p></div>
+      <div class="adim gorun gecik3"><div class="nokta"></div><b>2027</b><p>Kurulumu süren Söğüt Oluklu hazır beton santralimiz faaliyete giriyor.</p></div>
     </div>
   </div>
 </section>
@@ -463,12 +477,12 @@ footer .marka b{color:#fff}
       <article class="kart gorun">
         <div class="resim"><img src="img/santral.jpg" alt="Hazır beton santrali ve transmikser" loading="lazy"><span class="no">01</span></div>
         <div class="ic"><h3>Hazır Beton</h3><p>TS EN 206'ya uygun, reçetesi laboratuvarımızda hazırlanan, izlenebilir beton.</p>
-          <ul><li>Tüm dayanım sınıfları</li><li>Pompalı döküm hizmeti</li><li>Zamanında sevkiyat</li></ul></div>
+          <ul><li>Tüm dayanım sınıfları</li><li>36 m ve 43 m pompalarla döküm</li><li>Zamanında sevkiyat</li></ul></div>
       </article>
       <article class="kart gorun gecik1">
         <div class="resim"><img src="img/ocak-kamyon.jpg" alt="Taş ocağı ve kırma taş tesisi" loading="lazy"><span class="no">02</span></div>
         <div class="ic"><h3>Agrega</h3><p>Kendi taş ocaklarımızda kırılıp elenen, kalite planıyla kontrol edilen kırma taş.</p>
-          <ul><li>0–4 mm ince agrega</li><li>4–11 mm ve 11–22 mm iri agrega</li><li>Yıllık ~2,4 milyon ton</li></ul></div>
+          <ul><li>0–4 mm ince agrega</li><li>4–11 mm ve 11–22 mm iri agrega</li><li>İki ocakta 4.000.000 ton/yıl satış kapasitesi</li></ul></div>
       </article>
       <article class="kart gorun gecik2">
         <div class="resim"><img src="img/konkasor.jpg" alt="Konkasör ve stok sahası" loading="lazy"><span class="no">03</span></div>
@@ -478,7 +492,7 @@ footer .marka b{color:#fff}
       <article class="kart gorun gecik3">
         <div class="resim"><img src="img/hero-filo.jpg" alt="Arı Group nakliye kamyon filosu" loading="lazy"><span class="no">04</span></div>
         <div class="ic"><h3>Nakliye & Hafriyat</h3><p>Geniş araç ve iş makinesi parkıyla malzeme taşımacılığı ve hafriyat işleri.</p>
-          <ul><li>12 nakliye tırı</li><li>Ekskavatör ve yükleyiciler</li><li>Marmara & İç Anadolu</li></ul></div>
+          <ul><li>5 çiftçeker + 3 tekçeker kırkayak kamyon</li><li>2 tır çekici</li><li>3 loder, 2 ekskavatör</li></ul></div>
       </article>
     </div>
 
@@ -496,9 +510,9 @@ footer .marka b{color:#fff}
     <div class="ust-satir">
       <div class="gorun">
         <span class="etiket">Tesislerimiz</span>
-        <h2 class="baslik">Bilecik'te <em>üç</em> üretim noktası</h2>
+        <h2 class="baslik">Bilecik'te <em>5</em> üretim tesisi</h2>
       </div>
-      <p class="giris gorun gecik1">Taş ocağı, konkasör, mikronize öğütme ve hazır beton santrallerimizle hammaddeden nihai ürüne kadar üretimin her aşaması kendi tesislerimizde.</p>
+      <p class="giris gorun gecik1">Üç lokasyonda 2 hazır beton santrali, 2 agrega ocağı ve konkasör tesisi ile 1 mikronize öğütme tesisi. Hammaddeden nihai ürüne kadar üretimin her aşaması kendi tesislerimizde.</p>
     </div>
 
     <div class="tesis gorun">
@@ -511,7 +525,7 @@ footer .marka b{color:#fff}
         <h3>Bozüyük Hazır Beton Santrali</h3>
         <p>2014'ten bu yana üretimde olan merkez santralimiz, Bozüyük ve çevresindeki konut, sanayi ve kamu projelerine kesintisiz beton sağlıyor.</p>
         <div class="birimler"><span>Hazır beton santrali</span><span>Kalite kontrol laboratuvarı</span><span>Transmikser & pompa filosu</span></div>
-        <div class="kapasite"><b>639.360</b><span>ton / yıl üretim kapasitesi</span></div>
+        <div class="kapasite"><b>KGS</b><span>Uygunluk Belgeli hazır beton üretimi</span></div>
       </div>
     </div>
 
@@ -525,22 +539,22 @@ footer .marka b{color:#fff}
         <h3>Aşağıarmutlu Entegre Tesisi</h3>
         <p>Taş ocağından çıkan hammaddenin kırılıp elendiği, mikronize öğütüldüğü ve hazır betona dönüştüğü entegre üretim merkezimiz.</p>
         <div class="birimler"><span>Taş ocağı</span><span>Konkasör</span><span>Mikronize öğütme</span><span>Hazır beton santrali</span></div>
-        <div class="kapasite"><b>276.480</b><span>ton / yıl hazır beton kapasitesi</span></div>
+        <div class="kapasite"><b>4 tesis</b><span>tek lokasyonda entegre üretim</span></div>
       </div>
     </div>
 
     <div class="tesis gorun">
       <div class="t-foto">
-        <span class="yeni-rozet">2026 · Beton tesisi kuruluyor</span>
+        <span class="yeni-rozet">2027 · Beton santrali kuruluyor</span>
         <img src="img/konkasor-2.jpg" alt="Söğüt Oluklu taş ocağı ve konkasör" loading="lazy">
         <div class="yan"><img src="img/ocak-4.jpg" alt="Ocakta kamyon" loading="lazy"><img src="img/tesis-stok.jpg" alt="Stok sahası" loading="lazy"></div>
       </div>
       <div class="t-bilgi">
         <span class="t-yer"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z"/></svg>Oluklu Köyü · Söğüt / Bilecik</span>
         <h3>Söğüt Oluklu Tesisi</h3>
-        <p>Taş ocağı ve konkasör tesisimizde agrega üretimi sürüyor. 2026 yılı içinde devreye girecek yüksek kapasiteli, tam otomasyonlu yeni hazır beton santralimizin kuruluş çalışmaları başladı.</p>
-        <div class="birimler"><span>Taş ocağı</span><span>Konkasör</span><span>Yeni beton santrali (2026)</span></div>
-        <div class="kapasite"><b>Yakında</b><span>tam otomasyonlu beton üretimi</span></div>
+        <p>Taş ocağı ve konkasör tesisimizde agrega üretimi sürüyor. kurulumu süren ve 2027'de faaliyete girecek yüksek kapasiteli, tam otomasyonlu yeni hazır beton santralimizle bölgedeki hizmet gücümüz artacak.</p>
+        <div class="birimler"><span>Taş ocağı</span><span>Konkasör</span><span>Yeni beton santrali (2027)</span></div>
+        <div class="kapasite"><b>2027</b><span>tam otomasyonlu beton üretimi başlıyor</span></div>
       </div>
     </div>
   </div>
@@ -555,15 +569,17 @@ footer .marka b{color:#fff}
     <p class="giris gorun">Verimliliği, servis sürekliliği ve yakıt tasarrufu yüksek marka ve modelleri tercih ediyor, filomuzu her yıl büyütüyoruz.</p>
     <div class="park-grid">
       <div class="park-kutu gorun"><svg viewBox="0 0 48 48"><path d="M4 32h26V18H4zM30 24h8l6 6v2h-14"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/><ellipse cx="17" cy="25" rx="11" ry="6" transform="rotate(-12 17 25)"/></svg><b data-say="14">14</b><span>Transmikser</span></div>
-      <div class="park-kutu gorun gecik1"><svg viewBox="0 0 48 48"><path d="M4 36h22V26H4zM26 30h8l4 6h-12"/><circle cx="11" cy="40" r="3"/><circle cx="31" cy="40" r="3"/><path d="M10 26L22 8l14 4"/></svg><b data-say="3">3</b><span>Beton pompası</span></div>
-      <div class="park-kutu gorun gecik2"><svg viewBox="0 0 48 48"><path d="M3 34V16h26v18M29 22h9l6 7v5H29"/><circle cx="11" cy="37" r="4"/><circle cx="36" cy="37" r="4"/></svg><b data-say="12">12</b><span>Nakliye tırı</span></div>
-      <div class="park-kutu gorun gecik3"><svg viewBox="0 0 48 48"><path d="M6 34h22v-8H6zM28 30h6V18l-6-4M34 22l8 10h-6"/><circle cx="12" cy="38" r="3"/><circle cx="24" cy="38" r="3"/></svg><b data-say="3">3</b><span>Yükleyici</span></div>
+      <div class="park-kutu gorun gecik1"><svg viewBox="0 0 48 48"><path d="M4 36h22V26H4zM26 30h8l4 6h-12"/><circle cx="11" cy="40" r="3"/><circle cx="31" cy="40" r="3"/><path d="M10 26L22 8l14 4"/></svg><b data-say="3">3</b><span>Beton pompası<em>2 × 36 m, 1 × 43 m</em></span></div>
+      <div class="park-kutu gorun gecik2"><svg viewBox="0 0 48 48"><path d="M3 34V16h26v18M29 22h9l6 7v5H29"/><circle cx="11" cy="37" r="4"/><circle cx="36" cy="37" r="4"/></svg><b data-say="5">5</b><span>Çiftçeker kırkayak kamyon</span></div>
+      <div class="park-kutu gorun gecik3"><svg viewBox="0 0 48 48"><path d="M4 32V20l8-6h20v18M32 24h8l4 6v2H32"/><circle cx="10" cy="36" r="3.5"/><circle cx="19" cy="36" r="3.5"/><circle cx="36" cy="36" r="3.5"/></svg><b data-say="3">3</b><span>Tekçeker kırkayak kamyon</span></div>
+      <div class="park-kutu gorun"><svg viewBox="0 0 48 48"><path d="M3 34V16h26v18M29 22h9l6 7v5H29"/><circle cx="11" cy="37" r="4"/><circle cx="36" cy="37" r="4"/></svg><b data-say="2">2</b><span>Tır çekici</span></div>
+      <div class="park-kutu gorun gecik3"><svg viewBox="0 0 48 48"><path d="M6 34h22v-8H6zM28 30h6V18l-6-4M34 22l8 10h-6"/><circle cx="12" cy="38" r="3"/><circle cx="24" cy="38" r="3"/></svg><b data-say="3">3</b><span>Loder (yükleyici)</span></div>
       <div class="park-kutu gorun"><svg viewBox="0 0 48 48"><path d="M6 38h24M8 38v-8h18v8M14 30v-6h8v6M22 24l10-14 8 8-4 4"/></svg><b data-say="2">2</b><span>Ekskavatör</span></div>
-      <div class="park-kutu gorun gecik1"><svg viewBox="0 0 48 48"><path d="M4 40l12-20 8 10 6-8 14 18z"/><path d="M28 12l4-6 4 6"/></svg><b data-say="2">2</b><span>Maden ocağı</span></div>
+      <div class="park-kutu gorun gecik1"><svg viewBox="0 0 48 48"><path d="M4 40l12-20 8 10 6-8 14 18z"/><path d="M28 12l4-6 4 6"/></svg><b data-say="2">2</b><span>Agrega ocağı ve konkasör</span></div>
       <div class="park-kutu gorun gecik2"><svg viewBox="0 0 48 48"><path d="M18 6h12M20 6v14L8 40h32L28 20V6M14 30h20"/></svg><b data-say="3">3</b><span>Laboratuvar</span></div>
-      <div class="park-kutu gorun gecik3"><svg viewBox="0 0 48 48"><path d="M8 40V16l8-6v30M16 40V22h10v18M26 40V12h8v28M34 40V24h6v16M4 40h40"/></svg><b data-say="3">3</b><span>Beton santrali</span></div>
+      <div class="park-kutu gorun gecik3"><svg viewBox="0 0 48 48"><path d="M8 40V16l8-6v30M16 40V22h10v18M26 40V12h8v28M34 40V24h6v16M4 40h40"/></svg><b data-say="2">2</b><span>Hazır beton santrali<em>+1 kurulumda (2027)</em></span></div>
     </div>
-    <div class="son-yatirim gorun"><b>Son yatırımlar:</b> 5 kamyon, 1 tır, 1 Volvo paletli ekskavatör ve 2 Volvo lastik tekerlekli yükleyici filomuza katıldı.</div>
+    <div class="son-yatirim gorun"><b>Filomuz:</b> 14 transmikser, 3 beton pompası (2 adet 36 m, 1 adet 43 m), 5 çiftçeker ve 3 tekçeker kırkayak kamyon, 2 tır çekici, 3 loder ve 2 ekskavatör.</div>
   </div>
 </section>
 
@@ -576,10 +592,11 @@ footer .marka b{color:#fff}
         <h2 class="baslik">Her mikser <em>test edilmiş</em> güvence taşır</h2>
         <p class="giris">Üretimimiz TS EN 206 ve TS 13515 standartlarına göre kurulmuş Fabrika Üretim Kontrol sistemiyle yürütülür. Girdi malzemeden nihai ürüne kadar her aşama kalite planlarıyla izlenir ve kayıt altına alınır.</p>
         <div class="belgeler">
-          <div class="belge"><b>KGS Uygunluk Belgesi</b><span>Hazır betonda Kalite Güvence Sistemi</span></div>
+          <div class="belge"><span class="logo-yer kucuk" data-logo="kgs">KGS</span><b>KGS Uygunluk Belgesi</b><span>Hazır betonda Kalite Güvence Sistemi</span></div>
           <div class="belge"><b>G Uygunluk Belgesi</b><span>Yapı malzemesi ulusal uygunluk</span></div>
           <div class="belge"><b>ISO 9001:2015</b><span>Kalite Yönetim Sistemi Sertifikası</span></div>
           <div class="belge"><b>TS EN 206 · TS 13515</b><span>Fabrika üretim kontrolü ve beton standardı</span></div>
+          <div class="belge genis"><span class="logo-yer kucuk" data-logo="thbb">THBB</span><b>Türkiye Hazır Beton Birliği Üyesi</b><span>Sektörün kalite ve etik ilkelerine bağlı üretim</span></div>
         </div>
       </div>
       <div class="lab gorun gecik1">
@@ -623,6 +640,7 @@ footer .marka b{color:#fff}
       <div class="ref gorun gecik1"><i></i><b>Söğüt Altın Madeni</b><span>Gübretaş Maden Yatırımları A.Ş.</span></div>
       <div class="ref gorun gecik2"><i></i><b>Bozüyük Ağız ve Diş Sağlığı Merkezi</b><span>T.C.B İnşaat A.Ş.</span></div>
       <div class="ref gorun gecik3"><i></i><b>Erikli Rüzgâr Gülleri</b><span>Kent Doğaltaş Ltd. Şti.</span></div>
+      <div class="ref gorun"><i></i><b>Metristepe Rüzgâr Türbini Projesi</b><span>Gülsan Holding</span></div>
       <div class="ref gorun"><i></i><b>Eczacıbaşı</b><span>Accuro Yangın Söndürme Sistemleri</span></div>
       <div class="ref gorun gecik1"><i></i><b>Otosan</b><span>Gazioğlu Endüstriyel Yapı A.Ş.</span></div>
       <div class="ref gorun gecik2"><i></i><b>Demirer Kablo</b><span>CEZ Yapı Mühendislik A.Ş.</span></div>
@@ -733,7 +751,7 @@ footer .marka b{color:#fff}
       <div><h5>Faaliyetler</h5><ul><li><a href="#faaliyetler">Hazır Beton</a></li><li><a href="#faaliyetler">Agrega</a></li><li><a href="#faaliyetler">Mikronize Öğütme</a></li><li><a href="#faaliyetler">Nakliye & Hafriyat</a></li></ul></div>
       <div><h5>İletişim</h5><ul><li>4 Eylül Mh. Yeşilkent Cd. No:1/A<br>Bozüyük / Bilecik</li><li><a href="tel:+905306021986">0 530 602 19 86</a></li><li><a href="tel:+902283148441">0 228 314 84 41</a></li><li><a href="mailto:info@arigroup.gen.tr">info@arigroup.gen.tr</a></li></ul></div>
     </div>
-    <div class="f-alt"><span>© 2026 Arı Group. Tüm hakları saklıdır.</span><span>KGS · G Uygunluk · ISO 9001:2015</span></div>
+    <div class="f-alt"><span>© 2026 Arı Group. Tüm hakları saklıdır.</span><span>THBB Üyesi · KGS · G Uygunluk · ISO 9001:2015</span></div>
   </div>
 </footer>
 
